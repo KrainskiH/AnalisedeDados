@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+biopython
+matplotlib
+seaborn
+joblib
+scipy

@@ -1,0 +1,1 @@
+{"skip":0,"method":"KMeans","params":"{\"n_clusters\": 20, \"random_state\": 42}","n_clusters":20,"ari":0.046989264,"nmi":0.4167563637,"f1_macro":0.0912774725,"f1_micro":0.26,"int_silhouette":0.0004962651,"int_calinski":1.0132775666,"int_davies":1.87946453}
